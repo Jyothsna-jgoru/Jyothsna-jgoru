@@ -31,7 +31,7 @@
 <rect class="d" x="30" y="38" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.16s; transform-box:fill-box; transform-origin:center"><title>2025-12-22: 0 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="30" y="52" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.17s; transform-box:fill-box; transform-origin:center"><title>2025-12-23: 0 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="30" y="66" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.17s; transform-box:fill-box; transform-origin:center"><title>2025-12-24: 0 GitHub + 0 LeetCode</title></rect>
-<rect class="d" x="30" y="80" width="11" height="11" rx="2.5" fill="#26a641" style="animation-delay:0.18s; transform-box:fill-box; transform-origin:center"><title>2025-12-25: 0 GitHub + 2 LeetCode</title></rect>
+<rect class="d" x="30" y="80" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.18s; transform-box:fill-box; transform-origin:center"><title>2025-12-25: 0 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="30" y="94" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.19s; transform-box:fill-box; transform-origin:center"><title>2025-12-26: 0 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="30" y="108" width="11" height="11" rx="2.5" fill="#39d353" style="animation-delay:0.20s; transform-box:fill-box; transform-origin:center"><title>2025-12-27: 0 GitHub + 4 LeetCode</title></rect>
 <rect class="d" x="44" y="24" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.16s; transform-box:fill-box; transform-origin:center"><title>2025-12-28: 0 GitHub + 0 LeetCode</title></rect>
@@ -396,9 +396,10 @@
 <rect class="d" x="758" y="52" width="11" height="11" rx="2.5" fill="#0e4429" style="animation-delay:0.79s; transform-box:fill-box; transform-origin:center"><title>2026-12-22: 1 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="758" y="66" width="11" height="11" rx="2.5" fill="#0e4429" style="animation-delay:0.80s; transform-box:fill-box; transform-origin:center"><title>2026-12-23: 1 GitHub + 0 LeetCode</title></rect>
 <rect class="d" x="758" y="80" width="11" height="11" rx="2.5" fill="#0e4429" style="animation-delay:0.81s; transform-box:fill-box; transform-origin:center"><title>2026-12-24: 1 GitHub + 0 LeetCode</title></rect>
-<rect class="d" x="758" y="94" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.81s; transform-box:fill-box; transform-origin:center"><title>2026-12-25: 0 GitHub + 0 LeetCode</title></rect>
-<text class="mono" x="30" y="140">555 contributions in the last year</text>
-<text class="mono" x="30" y="153">longest streak: 77 days &#183; active: 239 of 370</text>
+<rect class="d" x="758" y="94" width="11" height="11" rx="2.5" fill="#0e4429" style="animation-delay:0.81s; transform-box:fill-box; transform-origin:center"><title>2026-12-25: 1 GitHub + 0 LeetCode</title></rect>
+<rect class="d" x="758" y="108" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:0.82s; transform-box:fill-box; transform-origin:center"><title>2026-12-26: 0 GitHub + 0 LeetCode</title></rect>
+<text class="mono" x="30" y="140">554 contributions in the last year</text>
+<text class="mono" x="30" y="153">longest streak: 77 days &#183; active: 239 of 371</text>
 <text class="mono" x="642" y="140">Less</text>
 <rect x="668" y="131" width="11" height="11" rx="2.5" fill="#161b22"/>
 <rect x="682" y="131" width="11" height="11" rx="2.5" fill="#0e4429"/>
